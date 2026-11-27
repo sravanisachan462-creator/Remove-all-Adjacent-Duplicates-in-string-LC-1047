@@ -1,0 +1,1 @@
+# Remove-all-Adjacent-Duplicates-in-string-LC-1047
